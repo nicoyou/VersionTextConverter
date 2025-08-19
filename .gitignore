@@ -1,4 +1,4 @@
-VersionTextConverter/__pycache__/
-VersionTextConverter/update_data.json
-VersionTextConverter/version_log.html
-.vs/
+__pycache__
+
+/update_data.json
+/version_log.html
