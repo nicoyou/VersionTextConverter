@@ -1,13 +1,15 @@
 import enum
 
-class JSON_KEY(str, enum.Enum):
-	date = "date"
-	file_name = "file_name"
-	version = "version"
-	title = "title"
+
+class JSON_KEY(enum.StrEnum):
+    date = "date"
+    file_name = "file_name"
+    version = "version"
+    title = "title"
+
 
 CHARACTER_ENCODING = "utf-8"
-EXPORT_JSON_PATH = "./update_data.json"
+EXPORT_JSON_PATH = "./release_notes.json"
 HTML_TEMPLATE = '''<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -79,9 +81,9 @@ BOX_HTML = '''
 					</div>'''
 
 HTML_ESCAPE_TABLE = [
-	["&", "&amp;"],
-	['"', "&quot;"],
-	["'", "&apos;"],
-	[">", "&gt;"],
-	["<", "&lt;"],
+    ["&", "&amp;"],
+    ['"', "&quot;"],
+    ["'", "&apos;"],
+    [">", "&gt;"],
+    ["<", "&lt;"],
 ]
